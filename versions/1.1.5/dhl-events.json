@@ -1,0 +1,18 @@
+{
+    "77123": {"wc_status": "wc-dhl-ready", "label": "DHLeC Ready for Pickup"},
+    "77206": {"wc_status": "wc-dhl-picked", "label": "DHLeC Picked up"},
+    "77429": {"wc_status": "wc-dhl-pkup-fail", "label": "DHLeC Pickup failed"},
+    "77015": {"wc_status": "wc-dhl-processed", "label": "DHLeC Processed"},
+    "77178": {"wc_status": "wc-dhl-arrived", "label": "DHLeC Arrived at Facility"},
+    "77090": {"wc_status": "wc-dhl-out-deliv", "label": "DHLeC Out for Delivery"},
+    "77093": {"wc_status": "wc-dhl-delivered", "label": "DHLeC Delivered"},
+    "77223": {"wc_status": "wc-dhl-cod-dep", "label": "DHLeC COD Deposited"},
+    "77222": {"wc_status": "wc-dhl-cod-rem", "label": "DHLeC COD Remitted"},
+    "77098": {"wc_status": "wc-dhl-fail-deliv", "label": "DHLeC Failed Delivery"},
+    "77170": {"wc_status": "wc-dhl-fail-deliv", "label": "DHLeC Failed Delivery"},
+    "77171": {"wc_status": "wc-dhl-fail-deliv", "label": "DHLeC Failed Delivery"},
+    "77101": {"wc_status": "wc-dhl-fail-deliv", "label": "DHLeC Failed Delivery"},
+    "77250": {"wc_status": "wc-dhl-ret-proc", "label": "DHLeC Return Processed"},
+    "77232": {"wc_status": "wc-dhl-ret-ofd", "label": "DHLeC Return OFD"},
+    "77174": {"wc_status": "wc-dhl-ret-deliv", "label": "DHLeC Return Delivered"}
+}
